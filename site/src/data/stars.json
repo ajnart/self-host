@@ -1,462 +1,462 @@
 {
  "actual-budget": {
   "repo": "actualbudget/actual",
-  "stars": 30119
+  "stars": 30564
  },
  "adguard-home": {
   "repo": "AdguardTeam/AdGuardHome",
-  "stars": 38285
+  "stars": 38971
  },
  "anchor": {
   "repo": "ZhFahim/anchor",
-  "stars": 1450
+  "stars": 1846
  },
  "archive-team-warrior": {
   "repo": "ArchiveTeam/warrior-dockerfile",
-  "stars": 461
+  "stars": 464
  },
  "aria2": {
   "repo": "aria2/aria2",
-  "stars": 43448
+  "stars": 43669
  },
  "audiobookshelf": {
   "repo": "advplyr/audiobookshelf",
-  "stars": 14958
+  "stars": 15177
  },
  "authelia": {
   "repo": "authelia/authelia",
-  "stars": 29603
+  "stars": 29775
  },
  "authentik": {
   "repo": "goauthentik/authentik",
-  "stars": 26282
+  "stars": 26520
  },
  "autobrr": {
   "repo": "autobrr/autobrr",
-  "stars": 3197
+  "stars": 3242
  },
  "bazarr": {
   "repo": "morpheus65535/bazarr",
-  "stars": 4411
+  "stars": 4464
  },
  "beszel": {
   "repo": "henrygd/beszel",
-  "stars": 27041
+  "stars": 27755
  },
  "bindery": {
   "repo": "vavallee/bindery",
-  "stars": 560
+  "stars": 600
  },
  "bookstack": {
   "repo": "BookStackApp/BookStack",
-  "stars": 19136
+  "stars": 19164
  },
  "borgmatic": {
   "repo": "borgmatic-collective/borgmatic",
-  "stars": 2364
+  "stars": 2375
  },
  "caddy": {
   "repo": "caddyserver/caddy",
-  "stars": 78921
+  "stars": 79764
  },
  "changedetection": {
   "repo": "dgtlmoon/changedetection.io",
-  "stars": 35671
+  "stars": 36148
  },
  "cleanuparr": {
   "repo": "Cleanuparr/Cleanuparr",
-  "stars": 2706
+  "stars": 2756
  },
  "cloudflare-tunnel": {
   "repo": "cloudflare/cloudflared",
-  "stars": 16483
+  "stars": 16828
  },
  "dashdot": {
   "repo": "MauriceNino/dashdot",
-  "stars": 3747
+  "stars": 3757
  },
  "deluge": {
   "repo": "deluge-torrent/deluge",
-  "stars": 1802
+  "stars": 1808
  },
  "dockge": {
   "repo": "louislam/dockge",
-  "stars": 24787
+  "stars": 24941
  },
  "docmost": {
   "repo": "docmost/docmost",
-  "stars": 22270
+  "stars": 22465
  },
  "emby": {
   "repo": "MediaBrowser/Emby",
-  "stars": 5012
+  "stars": 5037
  },
  "firefly-iii": {
   "repo": "firefly-iii/firefly-iii",
-  "stars": 25184
+  "stars": 25377
  },
  "freshrss": {
   "repo": "FreshRSS/FreshRSS",
-  "stars": 16540
+  "stars": 16710
  },
  "frigate": {
   "repo": "blakeblackshear/frigate",
-  "stars": 37358
+  "stars": 38072
  },
  "gatus": {
   "repo": "TwiN/gatus",
-  "stars": 12669
+  "stars": 12992
  },
  "glances": {
   "repo": "nicolargo/glances",
-  "stars": 33922
+  "stars": 34029
  },
  "gluetun": {
   "repo": "qdm12/gluetun",
-  "stars": 16021
+  "stars": 16247
  },
  "gotify": {
   "repo": "gotify/server",
-  "stars": 16193
+  "stars": 16243
  },
  "grafana": {
   "repo": "grafana/grafana",
-  "stars": 77788
+  "stars": 78350
  },
  "haproxy": {
   "repo": "haproxy/haproxy",
-  "stars": 6983
+  "stars": 7028
  },
  "headscale": {
   "repo": "juanfont/headscale",
-  "stars": 45509
+  "stars": 46267
  },
  "healthchecks": {
   "repo": "healthchecks/healthchecks",
-  "stars": 10511
+  "stars": 10571
  },
  "homarr": {
   "repo": "homarr-labs/homarr",
-  "stars": 5320
+  "stars": 5466
  },
  "home-assistant": {
   "repo": "home-assistant/core",
-  "stars": 92101
+  "stars": 92567
  },
  "homebox": {
   "repo": "sysadminsmedia/homebox",
-  "stars": 7807
+  "stars": 8023
  },
  "homebridge": {
   "repo": "homebridge/homebridge",
-  "stars": 25547
+  "stars": 25570
  },
  "immich": {
   "repo": "immich-app/immich",
-  "stars": 118613
+  "stars": 120539
  },
  "jackett": {
   "repo": "Jackett/Jackett",
-  "stars": 16340
+  "stars": 16447
  },
  "jellyfin": {
   "repo": "jellyfin/jellyfin",
-  "stars": 59153
+  "stars": 59935
  },
  "jellystat": {
   "repo": "CyferShepard/Jellystat",
-  "stars": 2507
+  "stars": 2524
  },
  "karakeep": {
   "repo": "karakeep-app/karakeep",
-  "stars": 30424
+  "stars": 30966
  },
  "keycloak": {
   "repo": "keycloak/keycloak",
-  "stars": 37775
+  "stars": 38139
  },
  "komga": {
   "repo": "gotson/komga",
-  "stars": 6834
+  "stars": 6893
  },
  "kopia": {
   "repo": "kopia/kopia",
-  "stars": 14615
+  "stars": 14941
  },
  "lidarr": {
   "repo": "Lidarr/Lidarr",
-  "stars": 5815
+  "stars": 5863
  },
  "linkwarden": {
   "repo": "linkwarden/linkwarden",
-  "stars": 20350
+  "stars": 20575
  },
  "lldap": {
   "repo": "lldap/lldap",
-  "stars": 6618
+  "stars": 6694
  },
  "loki": {
   "repo": "grafana/loki",
-  "stars": 29138
+  "stars": 29303
  },
  "maintainerr": {
   "repo": "Maintainerr/Maintainerr",
-  "stars": 2398
+  "stars": 2451
  },
  "mayan-edms": {
   "repo": "mayan-edms/Mayan-EDMS",
-  "stars": 850
+  "stars": 851
  },
  "mealie": {
   "repo": "mealie-recipes/mealie",
-  "stars": 13856
+  "stars": 14057
  },
  "miniflux": {
   "repo": "miniflux/v2",
-  "stars": 9905
+  "stars": 9994
  },
  "minio": {
   "repo": "minio/minio",
-  "stars": 61262
+  "stars": 61276
  },
  "navidrome": {
   "repo": "navidrome/navidrome",
-  "stars": 24608
+  "stars": 25083
  },
  "netbird": {
   "repo": "netbirdio/netbird",
-  "stars": 30833
+  "stars": 31412
  },
  "netdata": {
   "repo": "netdata/netdata",
-  "stars": 81326
+  "stars": 81717
  },
  "nextcloud": {
   "repo": "nextcloud/server",
-  "stars": 37455
+  "stars": 37687
  },
  "nginx-proxy-manager": {
   "repo": "NginxProxyManager/nginx-proxy-manager",
-  "stars": 34662
+  "stars": 34917
  },
  "node-red": {
   "repo": "node-red/node-red",
-  "stars": 23825
+  "stars": 23900
  },
  "ntfy": {
   "repo": "binwiederhier/ntfy",
-  "stars": 35408
+  "stars": 35826
  },
  "nzbget": {
   "repo": "nzbgetcom/nzbget",
-  "stars": 789
+  "stars": 799
  },
  "ollama": {
   "repo": "ollama/ollama",
-  "stars": 186440
+  "stars": 188635
  },
  "open-webui": {
   "repo": "open-webui/open-webui",
-  "stars": 158206
+  "stars": 159891
  },
  "oxynote": {
   "repo": "oxynote/oxynote",
-  "stars": 546
+  "stars": 716
  },
  "pangolin": {
   "repo": "fosrl/pangolin",
-  "stars": 23451
+  "stars": 24060
  },
  "paperless-ngx": {
   "repo": "paperless-ngx/paperless-ngx",
-  "stars": 47940
+  "stars": 48823
  },
  "patchmon": {
   "repo": "PatchMon/PatchMon",
-  "stars": 3614
+  "stars": 3723
  },
  "peanut": {
   "repo": "Brandawg93/PeaNUT",
-  "stars": 1732
+  "stars": 1749
  },
  "photoprism": {
   "repo": "photoprism/photoprism",
-  "stars": 40423
+  "stars": 40494
  },
  "pihole": {
   "repo": "pi-hole/pi-hole",
-  "stars": 61731
+  "stars": 62305
  },
  "portainer": {
   "repo": "portainer/portainer",
-  "stars": 38801
+  "stars": 38942
  },
  "postgresql": {
   "repo": "postgres/postgres",
-  "stars": 22753
+  "stars": 23012
  },
  "prometheus": {
   "repo": "prometheus/prometheus",
-  "stars": 67583
+  "stars": 68052
  },
  "prowlarr": {
   "repo": "Prowlarr/Prowlarr",
-  "stars": 7526
+  "stars": 7696
  },
  "qbittorrent": {
   "repo": "qbittorrent/qBittorrent",
-  "stars": 41464
+  "stars": 42100
  },
  "radarr": {
   "repo": "Radarr/Radarr",
-  "stars": 14736
+  "stars": 14920
  },
  "renovate": {
   "repo": "renovatebot/renovate",
-  "stars": 23061
+  "stars": 23342
  },
  "restic": {
   "repo": "restic/restic",
-  "stars": 37099
+  "stars": 37577
  },
  "romm": {
   "repo": "rommapp/romm",
-  "stars": 14284
+  "stars": 14538
  },
  "sabnzbd": {
   "repo": "sabnzbd/sabnzbd",
-  "stars": 3173
+  "stars": 3202
  },
  "scrypted": {
   "repo": "koush/scrypted",
-  "stars": 6045
+  "stars": 6066
  },
  "seafile": {
   "repo": "haiwen/seafile",
-  "stars": 15438
+  "stars": 15506
  },
  "seerr": {
   "repo": "seerr-team/seerr",
-  "stars": 13156
+  "stars": 13390
  },
  "slskd": {
   "repo": "slskd/slskd",
-  "stars": 4268
+  "stars": 4367
  },
  "sonarr": {
   "repo": "Sonarr/Sonarr",
-  "stars": 17621
+  "stars": 17902
  },
  "speedtest-tracker": {
   "repo": "alexjustesen/speedtest-tracker",
-  "stars": 6079
+  "stars": 6115
  },
  "spoolman": {
   "repo": "Donkie/Spoolman",
-  "stars": 3003
+  "stars": 3114
  },
  "sportarr": {
   "repo": "Sportarr/Sportarr",
-  "stars": 634
+  "stars": 674
  },
  "stalwart-mail": {
   "repo": "stalwartlabs/stalwart",
-  "stars": 15818
+  "stars": 16632
  },
  "stash": {
   "repo": "stashapp/stash",
-  "stars": 13375
+  "stars": 13504
  },
  "stirling-pdf": {
   "repo": "Stirling-Tools/Stirling-PDF",
-  "stars": 96130
+  "stars": 97783
  },
  "syncthing": {
   "repo": "syncthing/syncthing",
-  "stars": 90279
+  "stars": 91070
  },
  "tailscale": {
   "repo": "tailscale/tailscale",
-  "stars": 38835
+  "stars": 39931
  },
  "tandoor": {
   "repo": "TandoorRecipes/recipes",
-  "stars": 8727
+  "stars": 8755
  },
  "tdarr": {
   "repo": "HaveAGitGat/Tdarr",
-  "stars": 4390
+  "stars": 4416
  },
  "technitium-dns": {
   "repo": "TechnitiumSoftware/DnsServer",
-  "stars": 10325
+  "stars": 10494
  },
  "thingport": {
   "repo": "TautvydasDerzinskas/Thingport",
-  "stars": 292
+  "stars": 341
  },
  "tracearr": {
   "repo": "connorgallopo/Tracearr",
-  "stars": 2736
+  "stars": 2756
  },
  "traefik": {
   "repo": "traefik/traefik",
-  "stars": 65503
+  "stars": 65856
  },
  "transmission": {
   "repo": "transmission/transmission",
-  "stars": 15400
+  "stars": 15494
  },
  "trilium": {
   "repo": "TriliumNext/Trilium",
-  "stars": 38768
+  "stars": 39188
  },
  "tubearchivist": {
   "repo": "tubearchivist/tubearchivist",
-  "stars": 8584
+  "stars": 8634
  },
  "umami": {
   "repo": "umami-software/umami",
-  "stars": 40015
+  "stars": 40495
  },
  "unbound": {
   "repo": "NLnetLabs/unbound",
-  "stars": 5053
+  "stars": 5109
  },
  "unmanic": {
   "repo": "Unmanic/unmanic",
-  "stars": 2550
+  "stars": 2569
  },
  "uptime-kuma": {
   "repo": "louislam/uptime-kuma",
-  "stars": 93413
+  "stars": 95052
  },
  "valkey": {
   "repo": "valkey-io/valkey",
-  "stars": 27665
+  "stars": 27938
  },
  "vaultwarden": {
   "repo": "dani-garcia/vaultwarden",
-  "stars": 70477
+  "stars": 71880
  },
  "vector": {
   "repo": "vectordotdev/vector",
-  "stars": 22825
+  "stars": 23020
  },
  "victoria-metrics": {
   "repo": "VictoriaMetrics/VictoriaMetrics",
-  "stars": 18064
+  "stars": 18255
  },
  "wud": {
   "repo": "getwud/wud",
-  "stars": 4206
+  "stars": 4282
  },
  "your-spotify": {
   "repo": "Yooooomi/your_spotify",
-  "stars": 4619
+  "stars": 4634
  },
  "zerotier": {
   "repo": "zerotier/ZeroTierOne",
-  "stars": 17241
+  "stars": 17298
  }
 }
