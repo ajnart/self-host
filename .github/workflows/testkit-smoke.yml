@@ -36,7 +36,7 @@ jobs:
         working-directory: ${{ runner.temp }}/testkit-consumer
         run: npm ci
       - name: Prepare matching released helper and post cleanup
-        uses: ajnart/self-host/testkit@eb8569ec50a8c62d1406d55b19f6bfee218a4240
+        uses: ajnart/self-host/testkit@c8371baa64958daf95972ff32cb4dbe7c2b395d4
         with:
           working-directory: ${{ runner.temp }}/testkit-consumer
       - name: Check real fixture identity, rejected credentials and scoped cleanup
