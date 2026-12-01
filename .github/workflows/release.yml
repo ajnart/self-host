@@ -195,7 +195,7 @@ jobs:
           for arch in amd64 arm64; do
             (cd dist && grep -E " self-host_${version}_linux_${arch}\.tar\.gz\$" checksums.txt | sha256sum --check -)
           done
-      - uses: docker/setup-qemu-action@c7c53464625b32c7a7e944ae62b3e17d2b600130
+      - uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1
         if: steps.latest.outputs.publish == 'true'
         with:
           platforms: arm64
